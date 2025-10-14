@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body>
+    <div class="box">
+
+    <form action="/output" method="post" class="form">
+    <h1>Register</h1><br>
+    <label for="lname">Last Name</label>
+    <input type="text" id="ln" name="lname" required><br>
+    <label for="fname">First Name</label>
+    <input type="text" id="fn" name="fname" required ><br>
+
+    <label>Sex</label>
+<div class="sex-options">
+  <label><input type="radio" name="sex" value="Male" required> Male</label>
+  <label><input type="radio" name="sex" value="Female"> Female</label>
+</div><br>
+
+    <label for="institution">Institution</label>
+    <select id="institution" name="institution" required>
+        <option id="psu" name="psu" value="Pangasinan State University">Pangasinan State University</option>
+        <option id="ucu" name="ucu" value="Urdaneta City University">Urdaneta City University</option>
+        <option id="pu" name="pu" value="Panpacific University">Panpacific University</option>
+    </select><br>
+
+    <label for="email">E-Mail</label>
+    <input type="email" name="email"><br>
+    <input type="submit" value="Register"></br>
+    </form>
+    
+</div>  
+</body>
+</html>
